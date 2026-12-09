@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"V1 scaffold: shared online Commander table with core mechanics. Not a full rules engine.","main":"server.js","name":"commander-table","scripts":{"start":"node server.js"},"version":"0.1.0"}

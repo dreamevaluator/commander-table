@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commander Table</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Commander Table <span class="tag">v1 scaffold</span></h1>
+  <div id="roomInfo">Not in a room yet.</div>
+</header>
+
+<section id="lobby">
+  <div class="panel">
+    <h2>Join a game</h2>
+    <label>Your name <input id="nameInput" type="text" placeholder="Fred"></label>
+    <div class="row">
+      <button id="createBtn">Create room</button>
+      <input id="codeInput" type="text" placeholder="Room code" maxlength="6">
+      <button id="joinBtn">Join room</button>
+    </div>
+    <p class="hint">Share the room code with up to 3 friends. Everyone opens this page, joins the same room, loads a deck, then anyone can press Start game.</p>
+  </div>
+  <div class="panel">
+    <h2>Your deck</h2>
+    <div class="row">
+      <button id="preconBtn">Load Counter Blitz precon</button>
+      <span id="deckStatus" class="hint"></span>
+    </div>
+    <textarea id="deckText" rows="8" placeholder="Or paste a decklist here, one card per line, like:&#10;1 Tidus, Yuna's Guardian&#10;1 Sol Ring&#10;...&#10;Add a line '# Commander: Card Name' or end the commander's line with *CMDR*"></textarea>
+    <div class="row">
+      <button id="loadDeckBtn">Load pasted deck</button>
+      <button id="startBtn">Start game</button>
+    </div>
+  </div>
+</section>
+
+<main id="table" class="hidden">
+  <section id="opponents"></section>
+
+  <section id="centerBar">
+    <div id="turnInfo"></div>
+    <div class="row">
+      <button data-phase="Main">Main</button>
+      <button data-phase="Combat">Combat</button>
+      <button data-phase="End">End</button>
+      <button id="endTurnBtn">End turn</button>
+    </div>
+    <div id="log"></div>
+  </section>
+
+  <section id="myArea">
+    <div id="myStatus" class="panel slim"></div>
+    <h3>Your battlefield <span class="hint">(click a card to select it, then use the action bar)</span></h3>
+    <div id="myBattlefield" class="cardRow"></div>
+    <div id="actionBar" class="row hidden">
+      <span id="selectedName"></span>
+      <button data-act="tap">Tap / Untap</button>
+      <button data-act="counterPlus">+1/+1 +</button>
+      <button data-act="counterMinus">+1/+1 −</button>
+      <button data-act="toHand">To hand</button>
+      <button data-act="toGraveyard">To graveyard</button>
+      <button data-act="toExile">To exile</button>
+      <button data-act="toCommand">To command zone</button>
+    </div>
+    <h3>Your hand</h3>
+    <div id="myHand" class="cardRow"></div>
+    <h3>Your graveyard / exile</h3>
+    <div id="myPiles" class="cardRow small"></div>
+  </section>
+</main>
+
+<script src="client.js"></script>
+</body>
+</html>
