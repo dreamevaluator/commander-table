@@ -21,8 +21,12 @@ ws.onmessage = (ev) => {
     alert(msg.message);
   } else if (msg.type === 'deck_loading') {
     $('deckStatus').textContent = 'Loading deck from Scryfall (first time can take a bit)…';
+    $('startBtn').disabled = true;
+  } else if (msg.type === 'deck_progress') {
+    $('deckStatus').textContent = 'Loading deck… ' + msg.done + ' / ' + msg.total + ' cards.';
   } else if (msg.type === 'deck_loaded') {
     $('deckStatus').textContent = 'Deck loaded: ' + msg.info.total + ' cards' + (msg.info.commander ? ', commander ' + msg.info.commander : '') + '.';
+    $('startBtn').disabled = false;
   } else if (msg.type === 'state') {
     state = msg.state;
     render();

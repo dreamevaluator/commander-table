@@ -1,0 +1,660 @@
+{
+ "tidus, yuna's guardian": {
+  "name": "Tidus, Yuna's Guardian",
+  "mana_cost": "{G}{W}{U}",
+  "type_line": "Legendary Creature — Human Warrior",
+  "oracle_text": "At the beginning of combat on your turn, you may move a counter from target creature you control onto a second target creature you control.\nCheer — Whenever one or more creatures you control with counters on them deal combat damage to a player, you may draw a card and proliferate. Do this only once each turn.",
+  "image": "https://cards.scryfall.io/normal/front/2/c/2cfd4494-346c-4cbc-8072-e267254cefcc.jpg?1783906372"
+ },
+ "sol ring": {
+  "name": "Sol Ring",
+  "mana_cost": "{1}",
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add {C}{C}.",
+  "image": "https://cards.scryfall.io/normal/front/f/c/fc817e07-c1f3-469f-9cf7-0945dea7400f.jpg?1793021181"
+ },
+ "plains": {
+  "name": "Plains",
+  "mana_cost": "",
+  "type_line": "Basic Land — Plains",
+  "oracle_text": "({T}: Add {W}.)",
+  "image": "https://cards.scryfall.io/normal/front/0/9/09ac862f-0a51-44dd-b86f-9412b8218b13.jpg?1791578423"
+ },
+ "island": {
+  "name": "Island",
+  "mana_cost": "",
+  "type_line": "Basic Land — Island",
+  "oracle_text": "({T}: Add {U}.)",
+  "image": "https://cards.scryfall.io/normal/front/1/3/1335d293-3dd2-4f13-bd2c-22181f4528ee.jpg?1791578424"
+ },
+ "forest": {
+  "name": "Forest",
+  "mana_cost": "",
+  "type_line": "Basic Land — Forest",
+  "oracle_text": "({T}: Add {G}.)",
+  "image": "https://cards.scryfall.io/normal/front/2/e/2e781bfd-f8cb-4d20-b977-4359f3a21311.jpg?1791578317"
+ },
+ "command tower": {
+  "name": "Command Tower",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+  "image": "https://cards.scryfall.io/normal/front/a/7/a73297d2-580c-4174-a427-265f6916d09f.jpg?1793021256"
+ },
+ "arcane signet": {
+  "name": "Arcane Signet",
+  "mana_cost": "{2}",
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+  "image": "https://cards.scryfall.io/normal/front/7/9/795df2ee-fbfc-4961-852c-e3ec50cc52da.jpg?1793021117"
+ },
+ "evolving wilds": {
+  "name": "Evolving Wilds",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield tapped, then shuffle.",
+  "image": "https://cards.scryfall.io/normal/front/6/e/6e01ec28-d815-47a8-ab0f-d383a4736ebe.jpg?1793021295"
+ },
+ "yuna, grand summoner": {
+  "name": "Yuna, Grand Summoner",
+  "mana_cost": "{1}{G}{W}{U}",
+  "type_line": "Legendary Creature — Human Cleric",
+  "oracle_text": "Grand Summon — {T}: Add one mana of any color. When you next cast a creature spell this turn, that creature enters with two additional +1/+1 counters on it.\nWhenever another permanent you control is put into a graveyard from the battlefield, if it had one or more counters on it, you may put that number of +1/+1 counters on target creature.",
+  "image": "https://cards.scryfall.io/normal/front/3/1/31572625-b4a8-4ac0-8f08-999d6a6636d7.jpg?1783904638"
+ },
+ "auron, venerated guardian": {
+  "name": "Auron, Venerated Guardian",
+  "mana_cost": "{3}{W}",
+  "type_line": "Legendary Creature — Human Spirit Samurai",
+  "oracle_text": "Vigilance\nShooting Star — Whenever Auron attacks, put a +1/+1 counter on it. When you do, exile target creature defending player controls with power less than Auron's power until Auron leaves the battlefield.",
+  "image": "https://cards.scryfall.io/normal/front/c/b/cb82d614-13d8-40ec-9213-8e6852d37c9c.jpg?1783906371"
+ },
+ "chocobo knights": {
+  "name": "Chocobo Knights",
+  "mana_cost": "{3}{W}",
+  "type_line": "Creature — Human Knight",
+  "oracle_text": "Whenever you attack, creatures you control with counters on them gain double strike until end of turn.",
+  "image": "https://cards.scryfall.io/normal/front/e/8/e874e435-7ade-4299-9803-1358c0f07a8f.jpg?1783906370"
+ },
+ "gatta and luzzu": {
+  "name": "Gatta and Luzzu",
+  "mana_cost": "{2}{W}",
+  "type_line": "Legendary Creature — Human Soldier",
+  "oracle_text": "Flash\nWhen Gatta and Luzzu enters, choose target creature you control. If damage would be dealt to that creature this turn, prevent that damage and put that many +1/+1 counters on it.",
+  "image": "https://cards.scryfall.io/normal/front/4/7/4742c222-1f29-4e1a-a545-798d175255ca.jpg?1783906368"
+ },
+ "lord jyscal guado": {
+  "name": "Lord Jyscal Guado",
+  "mana_cost": "{1}{W}",
+  "type_line": "Legendary Creature — Spirit Cleric",
+  "oracle_text": "Flying\nAt the beginning of each end step, if you put a counter on a creature this turn, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")",
+  "image": "https://cards.scryfall.io/normal/front/1/3/134ef3cd-01ac-4d60-a277-df7ab7b8f88c.jpg?1783906367"
+ },
+ "summon: ixion": {
+  "name": "Summon: Ixion",
+  "mana_cost": "{2}{W}",
+  "type_line": "Enchantment Creature — Saga Unicorn",
+  "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Aerospark — Exile target creature an opponent controls until this Saga leaves the battlefield.\nII, III — Put a +1/+1 counter on each of up to two target creatures you control. You gain 2 life.\nFirst strike",
+  "image": "https://cards.scryfall.io/normal/front/a/c/acb35dcb-0bee-4deb-88bf-ffa1f110c67b.jpg?1783906365"
+ },
+ "summon: yojimbo": {
+  "name": "Summon: Yojimbo",
+  "mana_cost": "{3}{W}",
+  "type_line": "Enchantment Creature — Saga Samurai",
+  "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI — Exile target artifact, enchantment, or tapped creature an opponent controls.\nII, III — Until your next turn, creatures can't attack you unless their controller pays {2} for each of those creatures.\nIV — Create X Treasure tokens, where X is the number of opponents who control a creature with power 4 or greater.\nVigilance",
+  "image": "https://cards.scryfall.io/normal/front/c/d/cdbc2d28-ea35-47c6-af7e-07924e9d5794.jpg?1783906365"
+ },
+ "lulu, stern guardian": {
+  "name": "Lulu, Stern Guardian",
+  "mana_cost": "{2}{U}",
+  "type_line": "Legendary Creature — Human Wizard",
+  "oracle_text": "Whenever an opponent attacks you, choose target creature attacking you. Put a stun counter on that creature.\n{3}{U}: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "image": "https://cards.scryfall.io/normal/front/9/c/9c0b1d5d-2b10-4dde-bb95-8cbf780cca97.jpg?1783906362"
+ },
+ "o'aka, traveling merchant": {
+  "name": "O'aka, Traveling Merchant",
+  "mana_cost": "{1}{U}",
+  "type_line": "Legendary Creature — Human Citizen",
+  "oracle_text": "{T}, Remove a counter from a nonland permanent you control: Draw a card.",
+  "image": "https://cards.scryfall.io/normal/front/9/d/9d860089-fb88-4736-b7f4-b605551bedc8.jpg?1783906362"
+ },
+ "rikku, resourceful guardian": {
+  "name": "Rikku, Resourceful Guardian",
+  "mana_cost": "{2}{U}",
+  "type_line": "Legendary Creature — Human Artificer",
+  "oracle_text": "Whenever you put one or more counters on a creature, until end of turn, that creature can't be blocked by creatures your opponents control.\nSteal — {1}, {T}: Move a counter from target creature an opponent controls onto target creature you control. Activate only as a sorcery.",
+  "image": "https://cards.scryfall.io/normal/front/b/6/b62cd4af-7d7a-4b0b-b2d6-2086281c7b21.jpg?1783904646"
+ },
+ "summon: valefor": {
+  "name": "Summon: Valefor",
+  "mana_cost": "{4}{U}",
+  "type_line": "Enchantment Creature — Saga Drake",
+  "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)\nI — Sonic Wings — Each opponent chooses a creature with the greatest mana value among creatures they control. Return those creatures to their owners' hands.\nII, III, IV — Tap up to one target creature and put a stun counter on it.\nFlying",
+  "image": "https://cards.scryfall.io/normal/front/e/0/e0474d99-48e5-4e60-8cd6-537a10bcfea5.jpg?1783906359"
+ },
+ "maester seymour": {
+  "name": "Maester Seymour",
+  "mana_cost": "{2}{G}",
+  "type_line": "Legendary Creature — Human Elf Cleric",
+  "oracle_text": "At the beginning of combat on your turn, put a number of +1/+1 counters equal to Maester Seymour's power on another target creature you control.\n{3}{G}{G}: Monstrosity X, where X is the number of counters among creatures you control. (If this creature isn't monstrous, put X +1/+1 counters on it and it becomes monstrous.)",
+  "image": "https://cards.scryfall.io/normal/front/f/6/f6a4267b-aa76-4dec-bc72-252236c44968.jpg?1783906351"
+ },
+ "summon: magus sisters": {
+  "name": "Summon: Magus Sisters",
+  "mana_cost": "{4}{G}",
+  "type_line": "Enchantment Creature — Saga Faerie",
+  "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI, II, III — Choose one at random —\n• Combine Powers! — Put three +1/+1 counters on target creature.\n• Defense! — Put a shield counter on target creature. You gain 3 life.\n• Fight! — This creature fights up to one target creature an opponent controls.\nHaste",
+  "image": "https://cards.scryfall.io/normal/front/7/6/76a8cae7-e6ea-45eb-be8d-0e6a29b98aa6.jpg?1783906350"
+ },
+ "tromell, seymour's butler": {
+  "name": "Tromell, Seymour's Butler",
+  "mana_cost": "{2}{G}",
+  "type_line": "Legendary Creature — Elf Advisor",
+  "oracle_text": "Each other nontoken creature you control enters with an additional +1/+1 counter on it.\n{1}, {T}: Proliferate X times, where X is the number of nontoken creatures you control that entered this turn. (To proliferate, choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "image": "https://cards.scryfall.io/normal/front/0/f/0f4f6de2-1c3d-4f3b-b999-70879f9cbb26.jpg?1783906349"
+ },
+ "kimahri, valiant guardian": {
+  "name": "Kimahri, Valiant Guardian",
+  "mana_cost": "{2}{G}{U}",
+  "type_line": "Legendary Creature — Cat Warrior",
+  "oracle_text": "Vigilance\nRonso Rage — At the beginning of combat on your turn, put a +1/+1 counter on Kimahri and tap target creature an opponent controls. Then you may have Kimahri become a copy of that creature, except its name is Kimahri, Valiant Guardian and it has vigilance and this ability.",
+  "image": "https://cards.scryfall.io/normal/front/4/2/42006bd4-f6f0-4638-a50e-46d9d7a54b6e.jpg?1783906346"
+ },
+ "shelinda, yevon acolyte": {
+  "name": "Shelinda, Yevon Acolyte",
+  "mana_cost": "{G}{W}",
+  "type_line": "Legendary Creature — Human Cleric",
+  "oracle_text": "Lifelink\nWhenever another creature you control enters, put a +1/+1 counter on that creature if its power is less than Shelinda's power. Otherwise, put a +1/+1 counter on Shelinda.",
+  "image": "https://cards.scryfall.io/normal/front/6/f/6f2cec5d-50ea-4d0f-8925-eba06222d015.jpg?1783906342"
+ },
+ "sin, unending cataclysm": {
+  "name": "Sin, Unending Cataclysm",
+  "mana_cost": "{5}{G}{U}",
+  "type_line": "Legendary Creature — Leviathan Avatar",
+  "oracle_text": "Flying, trample\nAs Sin enters, remove all counters from any number of artifacts, creatures, and enchantments. Sin enters with X +1/+1 counters on it, where X is twice the number of counters removed this way.\nWhen Sin dies, put its counters on target creature you control, then shuffle this card into its owner's library.",
+  "image": "https://cards.scryfall.io/normal/front/f/c/fc0474b7-3d32-49b4-80c7-822de6cdbfa6.jpg?1783906341"
+ },
+ "wakka, devoted guardian": {
+  "name": "Wakka, Devoted Guardian",
+  "mana_cost": "{2}{G}{W}",
+  "type_line": "Legendary Creature — Human Warrior",
+  "oracle_text": "Reach, trample\nWhenever Wakka deals combat damage to a player, destroy up to one target artifact that player controls and put a +1/+1 counter on Wakka.\nBlitzball Captain — At the beginning of your end step, if a counter was put on Wakka this turn, put a +1/+1 counter on each other creature you control.",
+  "image": "https://cards.scryfall.io/normal/front/9/f/9f7fcef4-99fc-4df2-b0f5-4398f71b2fcf.jpg?1783906341"
+ },
+ "luminous broodmoth": {
+  "name": "Luminous Broodmoth",
+  "mana_cost": "{2}{W}{W}",
+  "type_line": "Creature — Insect",
+  "oracle_text": "Flying\nWhenever a creature you control without flying dies, return it to the battlefield under its owner's control with a flying counter on it.",
+  "image": "https://cards.scryfall.io/normal/front/b/b/bb65df55-d6a6-4a57-a903-e5eb17637982.jpg?1783931087"
+ },
+ "scholar of new horizons": {
+  "name": "Scholar of New Horizons",
+  "mana_cost": "{1}{W}",
+  "type_line": "Creature — Human Scout",
+  "oracle_text": "This creature enters with a +1/+1 counter on it.\n{T}, Remove a counter from a permanent you control: Search your library for a Plains card and reveal it. If an opponent controls more lands than you, you may put that card onto the battlefield tapped. If you don't put the card onto the battlefield, put it into your hand. Then shuffle.",
+  "image": "https://cards.scryfall.io/normal/front/e/8/e83e50d0-7851-4608-8cfd-63c54d1a7544.jpg?1783919722"
+ },
+ "sunscorch regent": {
+  "name": "Sunscorch Regent",
+  "mana_cost": "{3}{W}{W}",
+  "type_line": "Creature — Dragon",
+  "oracle_text": "Flying\nWhenever an opponent casts a spell, put a +1/+1 counter on this creature and you gain 1 life.",
+  "image": "https://cards.scryfall.io/normal/front/d/a/da6b530c-5a56-4dc1-8d36-6ed8d2c158a9.jpg?1783917176"
+ },
+ "chasm skulker": {
+  "name": "Chasm Skulker",
+  "mana_cost": "{2}{U}",
+  "type_line": "Creature — Squid Horror",
+  "oracle_text": "Whenever you draw a card, put a +1/+1 counter on this creature.\nWhen this creature dies, create X 1/1 blue Squid creature tokens with islandwalk, where X is the number of +1/+1 counters on this creature. (They can't be blocked as long as defending player controls an Island.)",
+  "image": "https://cards.scryfall.io/normal/front/7/9/794e01e7-430c-43cf-ba2b-1028cd088148.jpg?1783917173"
+ },
+ "bane of progress": {
+  "name": "Bane of Progress",
+  "mana_cost": "{4}{G}{G}",
+  "type_line": "Creature — Elemental",
+  "oracle_text": "When this creature enters, destroy all artifacts and enchantments. Put a +1/+1 counter on this creature for each permanent destroyed this way.",
+  "image": "https://cards.scryfall.io/normal/front/5/4/54c98a43-d358-4bb5-ba65-dff25c2f12ea.jpg?1783904550"
+ },
+ "forgotten ancient": {
+  "name": "Forgotten Ancient",
+  "mana_cost": "{3}{G}",
+  "type_line": "Creature — Elemental",
+  "oracle_text": "Whenever a player casts a spell, you may put a +1/+1 counter on this creature.\nAt the beginning of your upkeep, you may move any number of +1/+1 counters from this creature onto other creatures.",
+  "image": "https://cards.scryfall.io/normal/front/f/8/f8c9d744-8294-4747-ae7e-99be2b6e7479.jpg?1783903766"
+ },
+ "generous patron": {
+  "name": "Generous Patron",
+  "mana_cost": "{2}{G}",
+  "type_line": "Creature — Elf Advisor",
+  "oracle_text": "When this creature enters, support 2. (Put a +1/+1 counter on each of up to two other target creatures.)\nWhenever you put one or more counters on a creature you don't control, draw a card.",
+  "image": "https://cards.scryfall.io/normal/front/5/9/59ea095b-af0e-4178-b6f4-816abb635fc0.jpg?1783934853"
+ },
+ "gyre sage": {
+  "name": "Gyre Sage",
+  "mana_cost": "{1}{G}",
+  "type_line": "Creature — Elf Druid",
+  "oracle_text": "Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)\n{T}: Add {G} for each +1/+1 counter on this creature.",
+  "image": "https://cards.scryfall.io/normal/front/b/e/be573ae7-967a-4b98-9058-ec3ff82ff63f.jpg?1783917142"
+ },
+ "incubation druid": {
+  "name": "Incubation Druid",
+  "mana_cost": "{1}{G}",
+  "type_line": "Creature — Elf Druid",
+  "oracle_text": "{T}: Add one mana of any type that a land you control could produce. If this creature has a +1/+1 counter on it, add three mana of that type instead.\n{3}{G}{G}: Adapt 3. (If this creature has no +1/+1 counters on it, put three +1/+1 counters on it.)",
+  "image": "https://cards.scryfall.io/normal/front/b/3/b3d8c95e-09b9-46d6-80e9-95adb2c2ea9d.jpg?1783917139"
+ },
+ "rampant rejuvenator": {
+  "name": "Rampant Rejuvenator",
+  "mana_cost": "{3}{G}",
+  "type_line": "Creature — Plant Hydra",
+  "oracle_text": "This creature enters with two +1/+1 counters on it.\nWhen this creature dies, search your library for up to X basic land cards, where X is this creature's power, put them onto the battlefield, then shuffle.",
+  "image": "https://cards.scryfall.io/normal/front/1/6/16b06b17-f256-428f-9bed-f115af270f27.jpg?1783923987"
+ },
+ "tireless tracker": {
+  "name": "Tireless Tracker",
+  "mana_cost": "{2}{G}",
+  "type_line": "Creature — Human Scout",
+  "oracle_text": "Landfall — Whenever a land you control enters, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you sacrifice a Clue, put a +1/+1 counter on this creature.",
+  "image": "https://cards.scryfall.io/normal/front/b/0/b0da1ea2-6a42-4551-a6ae-5a7ddb70b56b.jpg?1793281436"
+ },
+ "altered ego": {
+  "name": "Altered Ego",
+  "mana_cost": "{X}{2}{G}{U}",
+  "type_line": "Creature — Shapeshifter",
+  "oracle_text": "This spell can't be countered.\nYou may have this creature enter as a copy of any creature on the battlefield, except it enters with X additional +1/+1 counters on it.",
+  "image": "https://cards.scryfall.io/normal/front/d/5/d51e076a-be33-4b2b-b52f-fe7b5bc56206.jpg?1783903758"
+ },
+ "fathom mage": {
+  "name": "Fathom Mage",
+  "mana_cost": "{2}{G}{U}",
+  "type_line": "Creature — Human Wizard",
+  "oracle_text": "Evolve (Whenever a creature you control enters, if that creature has greater power or toughness than this creature, put a +1/+1 counter on this creature.)\nWhenever a +1/+1 counter is put on this creature, you may draw a card.",
+  "image": "https://cards.scryfall.io/normal/front/2/2/22be6c55-f95e-498e-b6d2-65b7ed57d2d3.jpg?1783923228"
+ },
+ "walking ballista": {
+  "name": "Walking Ballista",
+  "mana_cost": "{X}{X}",
+  "type_line": "Artifact Creature — Construct",
+  "oracle_text": "This creature enters with X +1/+1 counters on it.\n{4}: Put a +1/+1 counter on this creature.\nRemove a +1/+1 counter from this creature: It deals 1 damage to any target.",
+  "image": "https://cards.scryfall.io/normal/front/5/2/5272436e-74f0-44c4-a291-ea8ebc3f1525.jpg?1783930088"
+ },
+ "grateful apparition": {
+  "name": "Grateful Apparition",
+  "mana_cost": "{1}{W}",
+  "type_line": "Creature — Spirit",
+  "oracle_text": "Flying\nWhenever this creature deals combat damage to a player or planeswalker, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "image": "https://cards.scryfall.io/normal/front/5/e/5e1cf888-dd41-4cc2-a16e-3414ef7a78ed.jpg?1783915449"
+ },
+ "duskshell crawler": {
+  "name": "Duskshell Crawler",
+  "mana_cost": "{1}{G}",
+  "type_line": "Creature — Insect",
+  "oracle_text": "When this creature enters, put a +1/+1 counter on target creature.\nEach creature you control with a +1/+1 counter on it has trample. (It can deal excess combat damage to the player or planeswalker it's attacking.)",
+  "image": "https://cards.scryfall.io/normal/front/6/6/66a3918e-978e-4bfb-ba83-6519704dee92.jpg?1783908645"
+ },
+ "protection magic": {
+  "name": "Protection Magic",
+  "mana_cost": "{1}{W}",
+  "type_line": "Instant",
+  "oracle_text": "Put a shield counter on each of up to three target creatures. (If a creature with a shield counter would be dealt damage or destroyed, remove a shield counter from it instead.)",
+  "image": "https://cards.scryfall.io/normal/front/9/1/917e9267-010d-450c-ab98-6f861250c437.jpg?1783906366"
+ },
+ "yuna's whistle": {
+  "name": "Yuna's Whistle",
+  "mana_cost": "{1}{G}{G}",
+  "type_line": "Instant",
+  "oracle_text": "Reveal cards from the top of your library until you reveal a creature card. Put that card into your hand and the rest on the bottom of your library in a random order. When you reveal a creature card this way, put X +1/+1 counters on target creature you control, where X is the mana value of that card.",
+  "image": "https://cards.scryfall.io/normal/front/8/e/8e591a23-15c3-4a65-a9d2-d1ce0f83552c.jpg?1783906349"
+ },
+ "pull from tomorrow": {
+  "name": "Pull from Tomorrow",
+  "mana_cost": "{X}{U}{U}",
+  "type_line": "Instant",
+  "oracle_text": "Draw X cards, then discard a card.",
+  "image": "https://cards.scryfall.io/normal/front/7/4/74d8d661-a43f-4cee-87d5-1f74433a283e.jpg?1783903821"
+ },
+ "endless detour": {
+  "name": "Endless Detour",
+  "mana_cost": "{G}{W}{U}",
+  "type_line": "Instant",
+  "oracle_text": "The owner of target spell, nonland permanent, or card in a graveyard puts it on their choice of the top or bottom of their library.",
+  "image": "https://cards.scryfall.io/normal/front/1/3/13798c8c-1aa5-4f95-979b-b971e73d715f.jpg?1783923087"
+ },
+ "destroy evil": {
+  "name": "Destroy Evil",
+  "mana_cost": "{1}{W}",
+  "type_line": "Instant",
+  "oracle_text": "Choose one —\n• Destroy target creature with toughness 4 or greater.\n• Destroy target enchantment.",
+  "image": "https://cards.scryfall.io/normal/front/a/f/af2498a2-3763-408a-9bd2-279034869285.jpg?1783903257"
+ },
+ "path to exile": {
+  "name": "Path to Exile",
+  "mana_cost": "{W}",
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "image": "https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463"
+ },
+ "an offer you can't refuse": {
+  "name": "An Offer You Can't Refuse",
+  "mana_cost": "{U}",
+  "type_line": "Instant",
+  "oracle_text": "Counter target noncreature spell. Its controller creates two Treasure tokens. (They're artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "image": "https://cards.scryfall.io/normal/front/a/8/a829747f-cf9b-4d81-ba66-9f0630ed4565.jpg?1783909078"
+ },
+ "inspiring call": {
+  "name": "Inspiring Call",
+  "mana_cost": "{2}{G}",
+  "type_line": "Instant",
+  "oracle_text": "Draw a card for each creature you control with a +1/+1 counter on it. Those creatures gain indestructible until end of turn. (Damage and effects that say \"destroy\" don't destroy them.)",
+  "image": "https://cards.scryfall.io/normal/front/2/5/2555ec7b-5cc2-4ffd-9344-6368019feff9.jpg?1783904804"
+ },
+ "yuna's decision": {
+  "name": "Yuna's Decision",
+  "mana_cost": "{3}{G}",
+  "type_line": "Sorcery",
+  "oracle_text": "Choose one —\n• Continue the Pilgrimage — Sacrifice a creature. If you do, draw a card, then you may put a creature card and/or a land card from your hand onto the battlefield.\n• Find Another Way — Return one or two target permanent cards from your graveyard to your hand.",
+  "image": "https://cards.scryfall.io/normal/front/5/0/5044eedb-f7d9-4b65-aa5b-fb494d00facd.jpg?1783906349"
+ },
+ "collective effort": {
+  "name": "Collective Effort",
+  "mana_cost": "{1}{W}{W}",
+  "type_line": "Sorcery",
+  "oracle_text": "Escalate—Tap an untapped creature you control. (Pay this cost for each mode chosen beyond the first.)\nChoose one or more —\n• Destroy target creature with power 4 or greater.\n• Destroy target enchantment.\n• Put a +1/+1 counter on each creature target player controls.",
+  "image": "https://cards.scryfall.io/normal/front/d/9/d9138f86-34dc-46d2-99f4-18eb3b26c253.jpg?1783903250"
+ },
+ "damning verdict": {
+  "name": "Damning Verdict",
+  "mana_cost": "{3}{W}{W}",
+  "type_line": "Sorcery",
+  "oracle_text": "Destroy all creatures with no counters on them.",
+  "image": "https://cards.scryfall.io/normal/front/5/b/5be40c34-6df0-4471-b99b-850ae2be9923.jpg?1783923375"
+ },
+ "farewell": {
+  "name": "Farewell",
+  "mana_cost": "{4}{W}{W}",
+  "type_line": "Sorcery",
+  "oracle_text": "Choose one or more —\n• Exile all artifacts.\n• Exile all creatures.\n• Exile all enchantments.\n• Exile all graveyards.",
+  "image": "https://cards.scryfall.io/normal/front/1/1/114d2180-093b-4838-97ad-badbc8ee50b0.jpg?1783913032"
+ },
+ "promise of loyalty": {
+  "name": "Promise of Loyalty",
+  "mana_cost": "{4}{W}",
+  "type_line": "Sorcery",
+  "oracle_text": "Each player puts a vow counter on a creature they control and sacrifices the rest. Each of those creatures can't attack you or planeswalkers you control for as long as it has a vow counter on it.",
+  "image": "https://cards.scryfall.io/normal/front/a/b/ab7e2cfa-9c5f-4594-bdcd-2dcd2fb3340b.jpg?1793111860"
+ },
+ "farseek": {
+  "name": "Farseek",
+  "mana_cost": "{1}{G}",
+  "type_line": "Sorcery",
+  "oracle_text": "Search your library for a Plains, Island, Swamp, or Mountain card, put it onto the battlefield tapped, then shuffle.",
+  "image": "https://cards.scryfall.io/normal/front/d/d/dde15e36-ad2d-4438-9b51-78a04bc80779.jpg?1793281387"
+ },
+ "three visits": {
+  "name": "Three Visits",
+  "mana_cost": "{1}{G}",
+  "type_line": "Sorcery",
+  "oracle_text": "Search your library for a Forest card, put it onto the battlefield, then shuffle.",
+  "image": "https://cards.scryfall.io/normal/front/9/9/99bf792f-963e-4509-8d3c-7db129c6a77f.jpg?1783903227"
+ },
+ "blitzball stadium": {
+  "name": "Blitzball Stadium",
+  "mana_cost": "{X}{U}",
+  "type_line": "Artifact",
+  "oracle_text": "When this artifact enters, support X. (Put a +1/+1 counter on each of up to X target creatures.)\nGo for the Goal! — {3}, {T}: Until end of turn, target creature gains \"Whenever this creature deals combat damage to a player, draw a card for each kind of counter on it\" and it can't be blocked this turn.",
+  "image": "https://cards.scryfall.io/normal/front/7/7/771808d9-d0c8-418b-ab6c-1ae6fc07ca20.jpg?1783906363"
+ },
+ "everflowing chalice": {
+  "name": "Everflowing Chalice",
+  "mana_cost": "{0}",
+  "type_line": "Artifact",
+  "oracle_text": "Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)\nThis artifact enters with a charge counter on it for each time it was kicked.\n{T}: Add {C} for each charge counter on this artifact.",
+  "image": "https://cards.scryfall.io/normal/front/f/a/fa293bcc-39aa-4642-8e34-6e4fbb30f962.jpg?1793021160"
+ },
+ "summoner's sending": {
+  "name": "Summoner's Sending",
+  "mana_cost": "{1}{W}",
+  "type_line": "Enchantment",
+  "oracle_text": "At the beginning of your end step, you may exile target creature card from a graveyard. If you do, create a 1/1 white Spirit creature token with flying. Put a +1/+1 counter on it if the exiled card's mana value is 4 or greater.",
+  "image": "https://cards.scryfall.io/normal/front/8/1/8150be1a-4bac-4c67-9165-9d6fc04a69cc.jpg?1783906365"
+ },
+ "sphere grid": {
+  "name": "Sphere Grid",
+  "mana_cost": "{1}{G}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a creature you control deals combat damage to a player, put a +1/+1 counter on that creature.\nUnlock Ability — Creatures you control with +1/+1 counters on them have reach and trample.",
+  "image": "https://cards.scryfall.io/normal/front/5/1/51188b1d-cb45-40f7-a3c2-5652b0679e02.jpg?1783906351"
+ },
+ "resourceful defense": {
+  "name": "Resourceful Defense",
+  "mana_cost": "{2}{W}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a permanent you control leaves the battlefield, if it had counters on it, put those counters on target permanent you control.\n{4}{W}: Move any number of counters from target permanent you control onto a second target permanent you control.",
+  "image": "https://cards.scryfall.io/normal/front/7/8/78743ab3-0289-4799-b139-a37964532b92.jpg?1783906046"
+ },
+ "together forever": {
+  "name": "Together Forever",
+  "mana_cost": "{W}{W}",
+  "type_line": "Enchantment",
+  "oracle_text": "When this enchantment enters, support 2. (Put a +1/+1 counter on each of up to two target creatures.)\n{1}: Choose target creature with a counter on it. When that creature dies this turn, return that card to its owner's hand.",
+  "image": "https://cards.scryfall.io/normal/front/1/b/1b19f82a-9724-41b1-934d-a8ec1493587b.jpg?1783904160"
+ },
+ "inexorable tide": {
+  "name": "Inexorable Tide",
+  "mana_cost": "{3}{U}{U}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever you cast a spell, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "image": "https://cards.scryfall.io/normal/front/4/0/40441345-23ca-47e4-b349-bd13d986e41e.jpg?1783938420"
+ },
+ "fight rigging": {
+  "name": "Fight Rigging",
+  "mana_cost": "{2}{G}",
+  "type_line": "Enchantment",
+  "oracle_text": "Hideaway 5 (When this enchantment enters, look at the top five cards of your library, exile one face down, then put the rest on the bottom in a random order.)\nAt the beginning of combat on your turn, put a +1/+1 counter on target creature you control. Then if you control a creature with power 7 or greater, you may play the exiled card without paying its mana cost.",
+  "image": "https://cards.scryfall.io/normal/front/8/6/86fd3454-efe7-4feb-a6ad-069ae2fdbd18.jpg?1783923103"
+ },
+ "hardened scales": {
+  "name": "Hardened Scales",
+  "mana_cost": "{G}",
+  "type_line": "Enchantment",
+  "oracle_text": "If one or more +1/+1 counters would be put on a creature you control, that many plus one +1/+1 counters are put on it instead.",
+  "image": "https://cards.scryfall.io/normal/front/9/9/99cfd1a8-49fd-4cc0-96f2-f9f159ce5d55.jpg?1783903765"
+ },
+ "path of discovery": {
+  "name": "Path of Discovery",
+  "mana_cost": "{3}{G}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a creature you control enters, it explores. (Reveal the top card of your library. Put that card into your hand if it's a land. Otherwise, put a +1/+1 counter on the creature, then put the card back or put it into your graveyard.)",
+  "image": "https://cards.scryfall.io/normal/front/8/0/8063528c-7347-4757-8254-5aa3e4b61c6f.jpg?1783903227"
+ },
+ "bred for the hunt": {
+  "name": "Bred for the Hunt",
+  "mana_cost": "{1}{G}{U}",
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever a creature you control with a +1/+1 counter on it deals combat damage to a player, you may draw a card.",
+  "image": "https://cards.scryfall.io/normal/front/d/1/d11dffef-98c8-400d-98a2-d4fa506f18c7.jpg?1783934723"
+ },
+ "brushland": {
+  "name": "Brushland",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{T}: Add {G} or {W}. This land deals 1 damage to you.",
+  "image": "https://cards.scryfall.io/normal/front/1/8/18d236ce-3b78-403a-b5f9-4fb44123d85b.jpg?1783920007"
+ },
+ "canopy vista": {
+  "name": "Canopy Vista",
+  "mana_cost": "",
+  "type_line": "Land — Forest Plains",
+  "oracle_text": "({T}: Add {G} or {W}.)\nThis land enters tapped unless you control two or more basic lands.",
+  "image": "https://cards.scryfall.io/normal/front/d/b/dbded07b-46d4-4efe-9ab1-00b8b1ae8e5a.jpg?1793281447"
+ },
+ "exotic orchard": {
+  "name": "Exotic Orchard",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add one mana of any color that a land an opponent controls could produce.",
+  "image": "https://cards.scryfall.io/normal/front/0/a/0a4a51a3-fb8b-4611-8f94-fbcab547423c.jpg?1793021293"
+ },
+ "flooded grove": {
+  "name": "Flooded Grove",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{G/U}, {T}: Add {G}{G}, {G}{U}, or {U}{U}.",
+  "image": "https://cards.scryfall.io/normal/front/d/f/df797e0d-8ae2-4fdb-a33d-4ba7852b0172.jpg?1783903731"
+ },
+ "fortified village": {
+  "name": "Fortified Village",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "As this land enters, you may reveal a Forest or Plains card from your hand. If you don't, this land enters tapped.\n{T}: Add {G} or {W}.",
+  "image": "https://cards.scryfall.io/normal/front/b/0/b0a062a6-fec2-48f8-9e13-f2126791c768.jpg?1793281454"
+ },
+ "glacial fortress": {
+  "name": "Glacial Fortress",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control a Plains or an Island.\n{T}: Add {W} or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/d/3/d306154a-7adb-4b35-b0cf-9c8d2fc1f72f.jpg?1793021313"
+ },
+ "hinterland harbor": {
+  "name": "Hinterland Harbor",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control a Forest or an Island.\n{T}: Add {G} or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/b/e/be99af65-ca51-48f4-a004-baf21e267cc8.jpg?1793281457"
+ },
+ "overflowing basin": {
+  "name": "Overflowing Basin",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{1}, {T}: Add {G}{U}.",
+  "image": "https://cards.scryfall.io/normal/front/6/3/6357d665-2b28-4747-ab43-b90176d78d42.jpg?1783903723"
+ },
+ "port town": {
+  "name": "Port Town",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "As this land enters, you may reveal a Plains or Island card from your hand. If you don't, this land enters tapped.\n{T}: Add {W} or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/3/3/33cdd576-d115-48c0-a903-dcd0ed8ee5ab.jpg?1793021344"
+ },
+ "prairie stream": {
+  "name": "Prairie Stream",
+  "mana_cost": "",
+  "type_line": "Land — Plains Island",
+  "oracle_text": "({T}: Add {W} or {U}.)\nThis land enters tapped unless you control two or more basic lands.",
+  "image": "https://cards.scryfall.io/normal/front/d/d/dd3d841f-9bac-4b4d-bf21-2dfadd1397fc.jpg?1793021358"
+ },
+ "skycloud expanse": {
+  "name": "Skycloud Expanse",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{1}, {T}: Add {W}{U}.",
+  "image": "https://cards.scryfall.io/normal/front/d/4/d4985fcd-d9d4-418c-a7ca-20233fcfa2b5.jpg?1793021374"
+ },
+ "sungrass prairie": {
+  "name": "Sungrass Prairie",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{1}, {T}: Add {G}{W}.",
+  "image": "https://cards.scryfall.io/normal/front/8/4/841f369e-6532-469c-8565-78094b33a3d9.jpg?1783903191"
+ },
+ "sunpetal grove": {
+  "name": "Sunpetal Grove",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped unless you control a Forest or a Plains.\n{T}: Add {G} or {W}.",
+  "image": "https://cards.scryfall.io/normal/front/1/0/10133c76-755c-413d-a515-f1c31c053eae.jpg?1795410975"
+ },
+ "temple of enlightenment": {
+  "name": "Temple of Enlightenment",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {W} or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/f/8/f8509382-b2f1-4b1d-98e5-4f622bebd9a4.jpg?1795411060"
+ },
+ "temple of mystery": {
+  "name": "Temple of Mystery",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {G} or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/d/6/d6389dee-0095-4e35-98fb-ba36aec8b8c4.jpg?1793281512"
+ },
+ "temple of plenty": {
+  "name": "Temple of Plenty",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)\n{T}: Add {G} or {W}.",
+  "image": "https://cards.scryfall.io/normal/front/e/e/ee59cd8e-490f-4382-a4e9-c6e2341897f1.jpg?1793281523"
+ },
+ "vineglimmer snarl": {
+  "name": "Vineglimmer Snarl",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "As this land enters, you may reveal a Forest or Island card from your hand. If you don't, this land enters tapped.\n{T}: Add {G} or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/c/c/cc43a85a-9b96-442b-acd1-cbf114a0543c.jpg?1793281535"
+ },
+ "ash barrens": {
+  "name": "Ash Barrens",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\nBasic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)",
+  "image": "https://cards.scryfall.io/normal/front/e/8/e8510205-4baa-4f1c-bf64-5d931e2ddf48.jpg?1783904155"
+ },
+ "forge of heroes": {
+  "name": "Forge of Heroes",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{T}: Choose target commander that entered this turn. Put a +1/+1 counter on it if it's a creature and a loyalty counter on it if it's a planeswalker.",
+  "image": "https://cards.scryfall.io/normal/front/5/f/5f11f053-5150-4a76-b2ca-9df3a0629911.jpg?1783915391"
+ },
+ "idyllic beachfront": {
+  "name": "Idyllic Beachfront",
+  "mana_cost": "",
+  "type_line": "Land — Plains Island",
+  "oracle_text": "({T}: Add {W} or {U}.)\nThis land enters tapped.",
+  "image": "https://cards.scryfall.io/normal/front/c/5/c50ec22c-decb-419f-ae52-78ea1706eb11.jpg?1783921261"
+ },
+ "nesting grounds": {
+  "name": "Nesting Grounds",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}.\n{1}, {T}: Move a counter from target permanent you control onto a second target permanent. Activate only as a sorcery.",
+  "image": "https://cards.scryfall.io/normal/front/c/2/c25ad164-4076-496d-833c-d607391b1ac8.jpg?1783904523"
+ },
+ "path of ancestry": {
+  "name": "Path of Ancestry",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\n{T}: Add one mana of any color in your commander's color identity. When that mana is spent to cast a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of your library. You may put that card on the bottom.)",
+  "image": "https://cards.scryfall.io/normal/front/4/a/4ac05a29-0722-4d8b-80e9-a46c38491c14.jpg?1793021342"
+ },
+ "radiant grove": {
+  "name": "Radiant Grove",
+  "mana_cost": "",
+  "type_line": "Land — Forest Plains",
+  "oracle_text": "({T}: Add {G} or {W}.)\nThis land enters tapped.",
+  "image": "https://cards.scryfall.io/normal/front/4/6/466fd4e6-f1dd-40c9-92df-1da48ab729d6.jpg?1783906973"
+ },
+ "seaside citadel": {
+  "name": "Seaside Citadel",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\n{T}: Add {G}, {W}, or {U}.",
+  "image": "https://cards.scryfall.io/normal/front/3/a/3a2bb545-87c2-4c09-b56d-8f2a2bf9f9e5.jpg?1793281488"
+ },
+ "tangled islet": {
+  "name": "Tangled Islet",
+  "mana_cost": "",
+  "type_line": "Land — Forest Island",
+  "oracle_text": "({T}: Add {G} or {U}.)\nThis land enters tapped.",
+  "image": "https://cards.scryfall.io/normal/front/b/b/bb1920f1-aab3-4066-8be9-029102886d03.jpg?1783903717"
+ },
+ "temple of the false god": {
+  "name": "Temple of the False God",
+  "mana_cost": "",
+  "type_line": "Land",
+  "oracle_text": "{T}: Add {C}{C}. Activate only if you control five or more lands.",
+  "image": "https://cards.scryfall.io/normal/front/c/d/cd5e9799-00e1-41a9-b5b9-5d5164c71561.jpg?1793281644"
+ }
+}

@@ -114,12 +114,14 @@ function makeInstance(cardData) {
   };
 }
 
-async function loadDeck(player, text) {
+async function loadDeck(player, text, onProgress) {
   const { entries, commanderName } = parseDecklist(text);
   const cards = [];
-  for (const { count, name } of entries) {
+  for (let i = 0; i < entries.length; i++) {
+    const { count, name } = entries[i];
     const data = await getCard(name);
-    for (let i = 0; i < count; i++) cards.push(makeInstance(data));
+    for (let j = 0; j < count; j++) cards.push(makeInstance(data));
+    if (onProgress) onProgress(i + 1, entries.length);
   }
   player.zones = { library: [], hand: [], battlefield: [], graveyard: [], exile: [], command: null };
   player.commanderCasts = 0;
@@ -191,6 +193,10 @@ function applyAction(room, player, msg) {
   const z = player.zones;
   switch (msg.action) {
     case 'draw': {
+      if (!z.library.length) {
+        roomLog(room, player.name + ' tried to draw, but the library is empty (deck still loading or not loaded).');
+        break;
+      }
       const n = Math.min(msg.count || 1, 20);
       for (let i = 0; i < n && z.library.length; i++) z.hand.push(z.library.pop());
       break;
@@ -242,6 +248,7 @@ function applyAction(room, player, msg) {
     case 'end_turn': {
       if (player.seat !== room.turnSeat) break;
       // Pass to the next seated player; untap their battlefield (core mechanic).
+      let passed = false;
       for (let step = 1; step <= 4; step++) {
         const next = (room.turnSeat + step) % 4;
         if (room.seats[next]) {
@@ -249,8 +256,16 @@ function applyAction(room, player, msg) {
           room.phase = 'Main';
           room.seats[next].zones.battlefield.forEach((c) => (c.tapped = false));
           roomLog(room, 'Turn passes to ' + room.seats[next].name + ' (untapped).');
+          passed = true;
           break;
         }
+      }
+      if (!passed) {
+        // Solo table (only one player seated): a turn still ends, so untap
+        // and start a fresh turn for the same player instead of doing nothing.
+        room.phase = 'Main';
+        player.zones.battlefield.forEach((c) => (c.tapped = false));
+        roomLog(room, 'Turn passes back to ' + player.name + ' (only player seated, untapped).');
       }
       break;
     }
@@ -355,7 +370,7 @@ wss.on('connection', (ws) => {
     if (msg.type === 'deck') {
       send(ws, { type: 'deck_loading' });
       try {
-        const info = await loadDeck(player, msg.text || '');
+        const info = await loadDeck(player, msg.text || '', (done, total) => send(ws, { type: 'deck_progress', done, total }));
         roomLog(room, player.name + ' loaded a deck (' + info.total + ' cards' + (info.commander ? ', commander: ' + info.commander : '') + ').');
         send(ws, { type: 'deck_loaded', info });
       } catch (err) {
@@ -366,6 +381,10 @@ wss.on('connection', (ws) => {
     }
 
     if (msg.type === 'start') {
+      // Never start on an empty library: that is exactly how a game ends up
+      // with zero cards in hand and a Draw button that silently does nothing.
+      const noDeck = room.seats.filter(Boolean).find((p) => p.zones.library.length === 0);
+      if (noDeck) return send(ws, { type: 'error', message: noDeck.name + ' has no deck loaded yet. Load a deck first, then Start game.' });
       startGame(room);
       broadcast(room);
       return;
